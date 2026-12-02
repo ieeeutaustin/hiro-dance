@@ -1,5 +1,7 @@
 ![HIRO Dance banner](<media/UT-IEEE-HIRO-Open-Playground-Banner (2).png>)
 
+[Watch the video!](https://youtu.be/dyQwGDaR_fs)
+
 # HIRO Dance
 
 An Arduino sketch that makes a HIRO robot perform a repeating dance and exercise sequence.
